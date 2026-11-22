@@ -9,11 +9,7 @@ This project uses India's Census 2011 C-21 workbook to describe disability categ
 3. Do States/UTs form distinguishable groups when compared by the proportions of disability categories?
 
 ## Dataset and important limitation
-The supplied C-21 table is titled *Disabled Population by Type of Disability, Marital Status, Age and Sex*. It contains disability type, age, sex and marital status. It does **not** contain education or employment outcome variables. Therefore this project does not claim to model school attendance, educational attainment, employment or unemployment. To add those analyses, download and merge the matching official Census tables:
-- C-29: education level by disability type and sex — https://censusindia.gov.in/nada/index.php/catalog/2255
-- C-22: educational attendance among ages 5–19 — https://censusindia.gov.in/census.website/en/data/tables
-- C-23: main workers, marginal workers and non-workers by disability type — https://censusindia.gov.in/nada/index.php/catalog/2251
-
+The supplied C-21 table is titled *Disabled Population by Type of Disability, Marital Status, Age and Sex*. It contains disability type, age, sex and marital status. 
 ## Machine-learning method
 - Unit of analysis: one record per State/UT (district code 000).
 - Features: each disability category's share of the State/UT's total disabled population.
