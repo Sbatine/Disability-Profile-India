@@ -1,4 +1,4 @@
-# Disability Profile of Indian States: Types of Disability and Links to Education and Work
+ # Disability Profile of Indian States: Types of Disability and Links to Education and Work
 
 ## Project overview
 This project uses India's Census 2011 C-21 workbook to describe disability categories across States and Union Territories and applies an exploratory unsupervised machine-learning method (K-means clustering) to group state/UT profiles by the composition of disability types.
