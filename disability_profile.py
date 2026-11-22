@@ -1,9 +1,4 @@
-#!/usr/bin/env python3
-"""Summarise the supplied India Census 2011 C-21 disability workbook.
-Usage: python disability_profile.py DDW-0000C-21.xlsx --out results
-Requires: pandas, openpyxl, matplotlib
-C-21 contains disability, age, sex and marital status, not education/work fields.
-"""
+
 import argparse
 from pathlib import Path
 import pandas as pd
