@@ -1,19 +1,6 @@
-#!/usr/bin/env python3
-"""Exploratory ML analysis of Census 2011 C-21 disability data.
 
-Run:
-  pip install pandas openpyxl matplotlib scikit-learn
-  python disability_ml.py DDW-0000C-21.xlsx --out results
 
-Method:
-  * Build one row per State/UT using district code 000.
-  * Convert disability-type counts to within-state shares.
-  * Standardize the eight shares and fit K-means for k=2..6.
-  * Compare candidate models with the silhouette coefficient.
-  * Save CSV tables and figures.
 
-Important: C-21 has no education or employment outcome variables. This script
-does not claim to predict educational or employment outcomes.
 """
 import argparse
 from pathlib import Path
